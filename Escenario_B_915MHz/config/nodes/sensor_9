@@ -1,0 +1,13 @@
+List of parameters
+------------------------------------------
+device_type:1
+device_id:9
+device_longitude:-77.98947036266327
+device_latitude:-1.4780979678172983
+device_elevation:0.0
+device_radius:340.0
+device_hide:0
+device_pic:0
+device_draw_battery:false
+device_sensor_unit_radius:20.0
+device_script_file_name:S9.csc

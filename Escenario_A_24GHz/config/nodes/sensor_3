@@ -1,0 +1,13 @@
+List of parameters
+------------------------------------------
+device_type:1
+device_id:3
+device_longitude:-77.9939603805542
+device_latitude:-1.4848387866244073
+device_elevation:0.0
+device_radius:160.0
+device_hide:0
+device_pic:0
+device_draw_battery:true
+device_sensor_unit_radius:20.0
+device_script_file_name:S3.csc
