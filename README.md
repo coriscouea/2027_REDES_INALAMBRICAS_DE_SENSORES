@@ -1,0 +1,2 @@
+# 2027_REDES_INAL-MBRICAS_DE_SENSORES
+Tareas del Sexto Semestre UEA
