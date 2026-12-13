@@ -1,2 +1,4 @@
-# 2027_REDES_INALAMBRICAS_DE_SENSORES
-Tareas del Sexto Semestre UEA
+# 2027\_REDES\_INALAMBRICAS\_DE\_SENSORES
+
+Tareas del Sexto Semestre UEA.
+
