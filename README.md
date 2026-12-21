@@ -2,3 +2,5 @@
 
 Tareas del Sexto Semestre UEA.
 
+Tarea Semana 3
+Tarea Semana 4
